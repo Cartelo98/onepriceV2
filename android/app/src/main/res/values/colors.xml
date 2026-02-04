@@ -1,0 +1,3 @@
+<resources>
+    <color name="splash_bg">#F9FAFB</color> <!-- même fond que ton Scaffold -->
+</resources>

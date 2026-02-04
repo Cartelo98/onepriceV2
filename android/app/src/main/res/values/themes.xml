@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Thème principal avec SplashScreen API (Android 12+) -->
+    <style name="Theme.OnePrice" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Couleur d'arrière-plan du splash -->
+        <item name="android:windowSplashScreenBackground">@color/splash_bg</item>
+
+        <!-- Icône animée du splash (vector/drawable ci-dessous) -->
+        <!--<item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>-->
+
+        <!-- Image de marque facultative, affichée en bas -->
+        <!-- <item name="android:windowSplashScreenBrandingImage">@drawable/splash_brand</item> -->
+
+        <!-- Fallback pour < API 31 : drawable plein écran -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+
+</resources>
